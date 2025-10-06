@@ -1,0 +1,33 @@
+/* Ensure footer stays at bottom */
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Navbar text softer and bigger */
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.75); /* Softer white */
+  font-size: 1.1rem; /* Bigger text */
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+  
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #ffffff;
+}
+.navbar{
+    height:10%;
+}
+/* Hero section gradient */
+section.bg-light {
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+}
